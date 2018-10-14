@@ -7,7 +7,7 @@ For Windows users go to start enter cmd, hit comandline.
 Go to folder where you download `TestCaseToJiraZefira.jar`.
 In comand line enter `java -jar TestCaseToJiraZefira.jar`.
 
-file you can find https://github.com/bnaj/TestCaseToJiraZefira/blob/master/Jar%20file.zip[link to program] just download it and unzip. 
+file you can here find https://github.com/bnaj/TestCaseToJiraZefira/blob/master/Jar%20file.zip[link to a program] just download it and unzip. 
 
 When you start program you see something like:
 
