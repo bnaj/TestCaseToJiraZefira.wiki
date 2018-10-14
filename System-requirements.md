@@ -1,7 +1,7 @@
-Intel i9-7900X or equivalent
-GTX Titan Z
-16Giga of ram
-Vr helm (no matter what manufacturer) you need is to read cmd logs......
+1. Intel i9-7900X or equivalent
+2. GTX Titan Z
+3. 16Giga of ram
+4. Vr helm (no matter what manufacturer) you need is to read cmd logs......
 
 I joked, you need:
 1. java
