@@ -10,4 +10,4 @@ I joked, you need:
 4. Link how do this: https://confluence.atlassian.com/doc/enabling-the-remote-api-150460.html
 5. You must have active Zephyr and Zapi. (You can bought it on jira market). If you pay for Zephyr you must pay also for Zapi!!! its terrible.
 
-Aplication should work on Linux and Windows (using Linux is better;)).      
+Application should work on Linux and Windows (using Linux is better;)).      
