@@ -1,4 +1,3 @@
-Welcome to the TestCaseToJiraZefira wiki!
 Hello I'm automate tester and this project become to life because i neead some tool to export test scenario from docx files to Zephira. 
 I'm not a programmer and... 
 I do not assume any liability for the operation of this program :)
