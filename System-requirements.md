@@ -5,8 +5,9 @@
 
 I joked, you need:
 1. java
-2. Its should work on Linux and Windows (using Linux is better;)).
-3. If you read this i suppose you have account on Jira.
-4. Your must have checked options in jira configuration which Enabling the Remote API.
-5. Link how do this: https://confluence.atlassian.com/doc/enabling-the-remote-api-150460.html
-6. You must have active Zephyr and Zapi. (You can bought it on jira market). If you pay for Zephyr you must pay also for Zapi!!! its terrible.      
+2. If you read this i suppose you have account on Jira.
+3. Your must have checked options in jira configuration which Enabling the Remote API.
+4. Link how do this: https://confluence.atlassian.com/doc/enabling-the-remote-api-150460.html
+5. You must have active Zephyr and Zapi. (You can bought it on jira market). If you pay for Zephyr you must pay also for Zapi!!! its terrible.
+
+Aplication should work on Linux and Windows (using Linux is better;)).      
