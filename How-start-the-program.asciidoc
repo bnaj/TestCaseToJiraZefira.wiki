@@ -1,0 +1,12 @@
+In this card i tell you how start this program. 
+
+1. You can download repo and start this in some ide.
+2. You can download jar and open it in cmd or Linux terminal.
+
+For Windows users go to start enter cmd, hit comandline.
+Go to folder where you download `TestCaseToJiraZefira.jar`.
+In comand line enter `java -jar TestCaseToJiraZefira.jar`.
+
+When you start program you see something like:
+
+ 
