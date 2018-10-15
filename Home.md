@@ -5,4 +5,5 @@ Hello I'm automate tester and this project become to life because i neead some t
 Binares jar in location:
 [ relase of TestCaseToJiraZefira.jar](https://github.com/bnaj/TestCaseToJiraZefira/releases/download/v1/TestCaseToJiraZefira.jar)
 In comand line or terminal go to folder where you download [TestCaseToJiraZefira.jar](https://github.com/bnaj/TestCaseToJiraZefira/releases/download/v1/TestCaseToJiraZefira.jar)
+
 And use comand `java -jar TestCaseToJiraZefira.jar`
