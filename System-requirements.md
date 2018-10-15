@@ -12,4 +12,3 @@ I joked, you need:
 
 Application should work on Linux and Windows (using Linux is better;)).    
 
-MANUAL/ INSTRUCTION : https://github.com/bnaj/TestCaseToJiraZefira/blob/master/Instruction.Documentation.docx  
